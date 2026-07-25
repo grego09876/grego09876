@@ -1,0 +1,177 @@
+/*================================================================================================================*/
+/*                                PRECIOS - Estilos Específicos                                                  */
+/*================================================================================================================*/
+
+.planes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+.plan {
+  background: var(--targetas);
+  border: 2px solid var(--bordes);
+  border-radius: 5px;
+  padding: 30px;
+  text-align: center;
+  color: var(--texto);
+  position: relative;
+  transition: all 0.3s ease;
+}
+.plan:hover {
+  border-color: var(--boton-principal);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.1);
+}
+.plan h4 {
+  color: var(--texto);
+  font-size: 18px;
+  margin: 0 0 15px;
+}
+.plan .precio {
+  color: var(--boton-principal);
+  font-size: 28px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.plan .precio-desc {
+  color: var(--texto-secundario);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.caracteristicas-plan {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: left;
+}
+.caracteristicas-plan li {
+  color: var(--texto-secundario);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+.caracteristicas-plan li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--boton-principal);
+  font-weight: bold;
+}
+.plan .tiempo {
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid var(--boton-principal);
+  color: var(--boton-principal);
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin: 20px 0;
+}
+.tabla-responsive{
+    overflow-x:auto;
+}
+
+.tabla-comparativa{
+    width:100%;
+    border-collapse:collapse;
+    min-width:700px;
+}
+.tabla-comparativa th {
+  background-color: var(--navbar);
+  color: var(--texto);
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--bordes);
+  font-size: 13px;
+}
+.tabla-comparativa td {
+  color: var(--texto-secundario);
+  padding: 15px;
+  border-bottom: 1px solid var(--bordes);
+  font-size: 13px;
+}
+.tabla-comparativa tr:hover {
+  background-color: rgba(37, 99, 235, 0.05);
+}
+
+/* RESPONSIVE - PRECIOS */
+@media (max-width: 768px) {
+  .planes-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  .plan {
+    padding: 20px;
+    border-width: 1px;
+  }
+  .plan h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .plan .precio {
+    font-size: 24px;
+    margin: 10px 0;
+  }
+  .plan .precio-desc {
+    font-size: 12px;
+  }
+  .caracteristicas-plan li {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  .tabla-comparativa th,
+  .tabla-comparativa td {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .tabla-comparativa {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .planes-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .plan {
+    padding: 15px;
+    margin-bottom: 10px;
+  }
+  .plan h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .plan .precio {
+    font-size: 20px;
+    margin: 8px 0;
+  }
+  .plan .precio-desc {
+    font-size: 11px;
+    margin-bottom: 15px;
+  }
+  .caracteristicas-plan li {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+    padding-left: 18px;
+  }
+  .plan .tiempo {
+    padding: 8px;
+    font-size: 11px;
+    margin: 15px 0;
+  }
+  .tabla-comparativa {
+    font-size: 11px;
+  }
+  .tabla-comparativa th,
+  .tabla-comparativa td {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
