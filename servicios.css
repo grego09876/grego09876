@@ -180,3 +180,24 @@
     font-size: 12px;
   }
 }
+
+/*================================================================================================================*/
+/*                                                                Efectos de animación                            */
+/*================================================================================================================*/
+
+.servicios-grid .targeta{
+
+    transform-style: preserve-3d;
+
+    transition:
+        box-shadow .35s,
+        transform .35s;
+
+}
+
+.servicios-grid .targeta:hover{
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.18);
+
+}

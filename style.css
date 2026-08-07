@@ -87,12 +87,37 @@ header h1 {
   text-transform: uppercase;
 }
 
-header .btn-solicitar {
+header .btn-solicitar button {
   background-color: var(--boton-principal);
   color: var(--texto);
   padding: 0.5rem 1.5rem;
   border-radius: 5px;
   text-decoration: none;
+}
+
+.btn-cotizar{
+    position:relative;
+    overflow:hidden;
+}
+
+.btn-cotizar::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:50px;
+    height:100%;
+    transform:skewX(-25deg);
+    animation:shine 2.8s linear infinite;
+}
+
+@keyframes shine{
+    0%{
+        left:-120%;
+    }
+    100%{
+        left:150%;
+    }
 }
 
 /*================================================================================================================*/
@@ -454,7 +479,8 @@ main .trabajamos .paso p {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 30px;
-  margin-top: 20px;
+  margin-top: 190px;
+  margin-bottom: 40px;
 }
 
 .servicio-desc {
@@ -493,11 +519,17 @@ main .trabajamos .paso p {
   background-color: var(--hover);
 }
 
+
+/*================================================================================================================*/
+/*                                PASOS SERVICIOS                                               */
+/*================================================================================================================*/
+
 .pasos-servicios {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
-  margin-top: 20px;
+  margin: 30px 0;
+  padding-top: 40px;
 }
 
 .paso-servicio {
@@ -608,7 +640,7 @@ main .trabajamos .paso p {
 /*================================================================================================================*/
 
 .testimonios {
-  margin-top: 80px;
+  margin-top: 150px;
   background: var(--navbar);
   border: 1px solid var(--bordes);
   border-radius: 5px;
@@ -1181,4 +1213,99 @@ main .trabajamos .paso p {
     width: 35px;
     height: 35px;
   }
+}
+
+
+/*================================================================================================================*/
+/*                                ANIMACIÓN DE ENTRADA                                                            */
+/*================================================================================================================*/
+#loader{
+
+    position:fixed;
+    inset:0;
+
+    background:#050505;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:999999;
+
+    overflow:hidden;
+
+}
+
+.loader-content{
+
+    text-align:center;
+    color:white;
+
+}
+
+.loader-logo{
+
+    width:120px;
+
+}
+
+.loader-title{
+
+    margin-top:20px;
+    font-size:2rem;
+
+}
+
+.loader-text{
+
+    margin:15px 0 30px;
+    color:#cfcfcf;
+
+}
+
+.loader-bar{
+
+    width:280px;
+    height:6px;
+
+    border-radius:50px;
+    overflow:hidden;
+
+    background:#262626;
+
+}
+
+.loader-progress{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#00d4ff,#00ff99);
+
+}
+
+/*================================================================================================================*/
+/*                                CURSOR DE LUZ                                                                    */
+/*================================================================================================================*/
+.cursor-light{
+    position: fixed;
+
+    width: 180px;
+    height: 180px;
+
+    background: rgba(0, 150, 255, 0.25);
+
+    border-radius: 50%;
+
+    filter: blur(40px);
+
+    pointer-events: none;
+
+    z-index: 99999;
+
+    left: 0;
+    top: 0;
+
+    transform: translate(-50%, -50%);
 }

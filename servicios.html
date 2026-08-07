@@ -9,10 +9,9 @@
   <link rel="stylesheet" href="servicios.css" />
   <link rel="icon" href="logowerd.png?v=1.1" type="image/png" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
-<body>
+<body class="servicios">
   <header>
     <div class="logo">
       <img src="logo_general.png?v=1.1" alt="Logo" />
@@ -23,7 +22,7 @@
     </button>
     <nav id="menu">
       <ul>
-        <li><a href="index.html">Inicio</a></li>
+        <li><a  href="index.html">Inicio</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="servicios.html">Servicios</a></li>
         <li><a href="filosofia.html">Filosofía</a></li>
@@ -33,10 +32,10 @@
       </ul>
     </nav>
     <div class="btn-solicitar">
-      <a href="contacto.html">🗯️Solicitar cotización</a>
+      <a class="btn-solicitar" href="contacto.html"><button class="btn btn-cotizar">Solicitar cotización</button></a>
     </div>
   </header>
-  <main data-aos="fade-up">
+  <main>
     <h2>• Nuestros servicios</h2>
     <div class="separador">
       <h3>Soluciones web <span class="destacado">completas</span></h3>
@@ -266,14 +265,21 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Web emprende RD. Todos los derechos reservados. Diseñado por Gregory Jose Trejo Pichardo. v.1.2</p>
+      <p>&copy; 2026 Web emprende RD. Todos los derechos reservados. Diseñado por Gregory Jose Trejo Pichardo. v2.0</p>
     </div>
   </footer>
   <a href="https://wa.me/18293417605" class="boton-whatsapp" target="_blank" rel="noopener noreferrer" title="Contáctanos por WhatsApp"><i class="fab fa-whatsapp"></i></a>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/TextPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/Observer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/MotionPathPlugin.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
   <script src="script.js"></script>
+  <div class="cursor-light"></div>
 </body>
 </html>
